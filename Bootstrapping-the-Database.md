@@ -1,5 +1,3 @@
-# Bootstrapping the Database
-
 A lot of functionality in Tradelib requires MySQL. This document provides the necessary details to setup the database for Tradelib.
 
 ## MySQL Setup
