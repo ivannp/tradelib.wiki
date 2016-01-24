@@ -35,3 +35,7 @@ Now things are setup to import Tradelib into Eclipse. Open Eclipse, and create a
 ![](https://github.com/ivannp/wiki-images/blob/master/eclipse1.jpg)
 
 Yes, the name should match what we have already created in the workspace. Hit enter, and we are done. There is a _Tradelib_ project in our workspace.
+
+![](https://github.com/ivannp/wiki-images/blob/master/eclipse2.jpg)
+
+The idea of this layout is to share the same workspace between the framework, _Tradelib_, and the strategies. Each will still have its own directory, thus, a separate Git project, so one doesn't mess up the library open source code with the, likely, proprietary strategy code.
