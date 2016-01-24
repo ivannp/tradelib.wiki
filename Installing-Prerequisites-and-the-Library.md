@@ -16,6 +16,10 @@ First, using the command line, go to the _tradelib_ directory. On windows (using
 
     cd c:\ttt\jtrading\tradelib
 
+Run the following to setup the project for Eclipse:
+
+    mvn eclipse:eclipse
+
 
 
 in which we want to put the Tradelib directory.
