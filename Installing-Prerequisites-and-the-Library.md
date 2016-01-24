@@ -30,4 +30,8 @@ This produces an output like:
 
 ![](https://github.com/ivannp/wiki-images/blob/master/ps1.jpg)
 
-Now things are setup to import Tradelib into Eclipse. Open Eclipse, and create a new project calling it Tradelib. Yes, the name should match what we have already created in the workspace. Hit enter, and we are done. There is a tradelib project in our workspace.
+Now things are setup to import Tradelib into Eclipse. Open Eclipse, and create a new Java project calling it Tradelib.
+
+![](https://github.com/ivannp/wiki-images/blob/master/eclipse1.jpg)
+
+Yes, the name should match what we have already created in the workspace. Hit enter, and we are done. There is a _Tradelib_ project in our workspace.
