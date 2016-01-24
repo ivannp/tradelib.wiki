@@ -18,16 +18,14 @@ Using the Windows Explorer, go into that empty directory. Right click, and from 
 
 Once the operation finishes, there is a _tradelib_ directory in jtrading. The next step is to setup things for Eclipse.
 
-setup Tradelib for Eclipse:
-
-
 First, using the command line, go to the _tradelib_ directory. On windows (using PowerShell):
 
     cd c:\ttt\jtrading\tradelib
 
+Then setup the Eclipse project via Maven:
 
     mvn eclipse:eclipse
 
+This produces an output like:
 
-
-in which we want to put the Tradelib directory.
+![](https://github.com/ivannp/wiki-images/blob/master/ps1.jpg)
