@@ -12,9 +12,9 @@ Create a directory called _jtrading_. For this instructions, I will assume the f
 
 Once the operation finishes, there is a _tradelib_ directory in jtrading. Time to setup things for Eclipse.
 
-First, using the command line, go to the tradelib directory. On windows:
+First, using the command line, go to the _tradelib_ directory. On windows (using PowerShell):
 
-
+    cd c:\ttt\jtrading\tradelib
 
 
 
