@@ -8,7 +8,7 @@ After installing Java, Maven, Tortoise Git and Eclipse, it's time to clone the T
 
 Create a directory called _jtrading_. For this instructions, I will assume the full path is: _C:\ttt\jtrading_. Using the Windows Explorer, go into that empty directory. Right click, and from the context menu select _Git Clone_. Setup Tradelib's repository path in the Tortoise window:
 
-!(https://github.com/ivannp/wiki-images/blob/master/t1.jpg).
+![](https://github.com/ivannp/wiki-images/blob/master/t1.jpg).
 
 Once the operation finishes, there is a _tradelib_ directory in jtrading. Time to setup things for Eclipse.
 
