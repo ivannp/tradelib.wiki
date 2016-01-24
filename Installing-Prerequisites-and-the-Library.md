@@ -6,17 +6,25 @@ Nowadays one can use a package manager to install software on pretty much all op
 ### Cloning Tradelib
 After installing Java, Maven, Tortoise Git and Eclipse, it's time to clone the Tradelib repository. The fastest way is to clone Tradelib directory into the Eclipse workspace directory. Again, in my workflow I have a workspace which is used only for trading related tasks. So, let's follow this design.
 
-Create a directory called _jtrading_. For this instructions, I will assume the full path is: _C:\ttt\jtrading_. Using the Windows Explorer, go into that empty directory. Right click, and from the context menu select _Git Clone_. Setup Tradelib's repository path in the Tortoise window:
+Create a directory called _jtrading_. For this instructions, I will assume the full path is: _C:\ttt\jtrading_. First, initialize the workspace, by making it the active workspace in Eclipse. For that, open Eclipse, and from the File menu select _Switch Workspace_.
+
+![](https://github.com/ivannp/wiki-images/blob/master/workspace.jpg).
+
+Choose _Other_ and then _C:\ttt\jtrading_ into the following dialog box. Now we have an initialized workspace. Close Eclipse and let's clone Tradelib.
+
+Using the Windows Explorer, go into that empty directory. Right click, and from the context menu select _Git Clone_. Setup Tradelib's repository path in the Tortoise window:
 
 ![](https://github.com/ivannp/wiki-images/blob/master/t1.jpg).
 
-Once the operation finishes, there is a _tradelib_ directory in jtrading. Time to setup things for Eclipse.
+Once the operation finishes, there is a _tradelib_ directory in jtrading. The next step is to setup things for Eclipse.
+
+setup Tradelib for Eclipse:
+
 
 First, using the command line, go to the _tradelib_ directory. On windows (using PowerShell):
 
     cd c:\ttt\jtrading\tradelib
 
-Run the following to setup the project for Eclipse:
 
     mvn eclipse:eclipse
 
