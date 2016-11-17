@@ -43,7 +43,7 @@ At this point, there is a **tradelib** project in our workspace and after a bit 
 
 ![](https://github.com/ivannp/wiki-images/blob/master/eclipse2.jpg)
 
-Next, clonesimple-momentum:
+Next, clone simple-momentum:
 
 ![](https://github.com/ivannp/wiki-images/blob/master/t2.png)
 
@@ -53,4 +53,8 @@ In order to build from Eclipse, there is one last step - we need to add **tradel
 
 ![](https://github.com/ivannp/wiki-images/blob/master/eclipse5.png)
 
-In the **Properties for simple-momentum** dialog box, first change the tab to **Projects**, then hit the **Add...** and mark **tradelib**. Hit OK and we are done.
+In the **Properties for simple-momentum** dialog box, first change the tab to **Projects**, then hit the **Add...** and mark **tradelib**.
+
+![](https://github.com/ivannp/wiki-images/blob/master/eclipse5.png)
+
+Hit OK and we are done.
