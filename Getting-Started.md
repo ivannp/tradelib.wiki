@@ -1,6 +1,5 @@
 This is a tutorial how to install the **tradelib** library and get running an example using it.
 
-### Cloning Tradelib and Simple-Momentum
 The fastest way is to clone Tradelib directory into the Eclipse workspace directory. Again, in my workflow I have a workspace which is used only for trading related tasks. So, let's follow this design.
 
 Create a directory called **jtrading**. For this instructions, I will assume the full path is: **C:\ttt\jtrading**. First, initialize the workspace, by making it the active workspace in Eclipse. For that, open Eclipse, and from the File menu select **Switch Workspace**.
@@ -13,7 +12,7 @@ For the cloning step I am using [Tortoise Git](https://tortoisegit.org/), but an
 
 Using the Windows Explorer , go into the empty **c:\ttt\jtrading** directory. Right click, and from the context menu select **Git Clone**. Setup **tradelib's** repository path in the Tortoise window:
 
-![](https://github.com/ivannp/wiki-images/blob/master/t1.jpg).
+![](https://github.com/ivannp/wiki-images/blob/master/t1.png).
 
 Once the operation finishes, there is a **tradelib** directory in **jtrading**.
 
@@ -30,11 +29,28 @@ Now things are setup to import **tradelib** into Eclipse. Open Eclipse, and crea
 
 ![](https://github.com/ivannp/wiki-images/blob/master/eclipse1.jpg)
 
-When the **Create a Java Project** dialog appears, put **tradelib** as the name:
+When the **New Java Project** dialog appears, put **tradelib** as the name:
 
 ![](https://github.com/ivannp/wiki-images/blob/master/eclipse3.png)
 
-Yes, the name should match the folder we have already created in the workspace. Hit enter, and we are done. There is a **tradelib** project in our workspace.
+Yes, the name should match the folder we have already created in the workspace. Select **Finish**.
+
+The next step is to convert **tradelib** to a maven project. Right click on the project, select **Configure** and then **Convert to Maven Project**:
+
+![](https://github.com/ivannp/wiki-images/blob/master/eclipse4.png)
+
+At this point, there is a **tradelib** project in our workspace and after a bit it should show without any errors.
 
 ![](https://github.com/ivannp/wiki-images/blob/master/eclipse2.jpg)
 
+Next, clonesimple-momentum:
+
+![](https://github.com/ivannp/wiki-images/blob/master/t2.png)
+
+Next follow the same steps as above, adding **simple-momentum** to the workspace and converting **simple-momentum** to a maven project.
+
+In order to build from Eclipse, there is one last step - we need to add **tradelib** as a dependency for **simple-momentum**. Right click on the **simple-momentum** project, and select **Build Path**, then **Configure Build Path**.
+
+![](https://github.com/ivannp/wiki-images/blob/master/eclipse5.png)
+
+In the **Properties for simple-momentum** dialog box, first change the tab to **Projects**, then hit the **Add...** and mark **tradelib**. Hit OK and we are done.
