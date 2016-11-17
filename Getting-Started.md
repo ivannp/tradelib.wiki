@@ -1,4 +1,4 @@
-This is a tutorial how to install the **tradelib** library and get running an example using it.
+This tutorial covers in details how to install the **tradelib** library and how to get running the **simple-momentum** strategies which uses **tradelib**.
 
 ## Cloning the Projects and Setting Up the Workspace
 
