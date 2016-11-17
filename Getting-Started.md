@@ -19,7 +19,7 @@ Repeat the steps above cloning the [Simple Momentum Strategy](https://github.com
 
 Now _jtrading_ contains two subfolders:
 
-
+![](https://github.com/ivannp/wiki-images/blob/master/fe1.jpg).
 
 First, using the command line, go to the _tradelib_ directory. On windows (using PowerShell):
 
