@@ -1,44 +1,40 @@
-This is a tutorial how to install and get running Tradelib and an example.
+This is a tutorial how to install the **tradelib** library and get running an example using it.
 
 ### Cloning Tradelib and Simple-Momentum
 The fastest way is to clone Tradelib directory into the Eclipse workspace directory. Again, in my workflow I have a workspace which is used only for trading related tasks. So, let's follow this design.
 
-Create a directory called _jtrading_. For this instructions, I will assume the full path is: _C:\ttt\jtrading_. First, initialize the workspace, by making it the active workspace in Eclipse. For that, open Eclipse, and from the File menu select _Switch Workspace_.
+Create a directory called **jtrading**. For this instructions, I will assume the full path is: **C:\ttt\jtrading**. First, initialize the workspace, by making it the active workspace in Eclipse. For that, open Eclipse, and from the File menu select **Switch Workspace**.
 
 ![](https://github.com/ivannp/wiki-images/blob/master/workspace.jpg).
 
-Choose _Other_ and then _C:\ttt\jtrading_ into the following dialog box. Now we have an initialized workspace. Close Eclipse and let's clone Tradelib.
+Choose **Other** and then **C:\ttt\jtrading** into the following dialog box. Now we have an initialized workspace. Let's clone **tradelib** now.
 
-Using the Windows Explorer, go into that empty directory. Right click, and from the context menu select _Git Clone_. Setup Tradelib's repository path in the Tortoise window:
+For the cloning step I am using [Tortoise Git](https://tortoisegit.org/), but any Git shell would do.
+
+Using the Windows Explorer , go into the empty **c:\ttt\jtrading** directory. Right click, and from the context menu select **Git Clone**. Setup **tradelib's** repository path in the Tortoise window:
 
 ![](https://github.com/ivannp/wiki-images/blob/master/t1.jpg).
 
-Once the operation finishes, there is a _tradelib_ directory in jtrading.
+Once the operation finishes, there is a **tradelib** directory in **jtrading**.
 
 Repeat the steps above cloning the [Simple Momentum Strategy](https://github.com/ivannp/simple-momentum) into the same workspace.
 
-Now _jtrading_ contains two subfolders:
+Now **jtrading** contains two subfolders:
 
-![](https://github.com/ivannp/wiki-images/blob/master/fe1.jpg).
+* tradelib
+* simple-momentum
 
-First, using the command line, go to the _tradelib_ directory. On windows (using PowerShell):
+For each of these two we need to add them to the workspace and change them to maven project.
 
-    cd c:\ttt\jtrading\tradelib
-
-Then setup the Eclipse project via Maven:
-
-    mvn eclipse:eclipse
-
-This produces an output like:
-
-![](https://github.com/ivannp/wiki-images/blob/master/ps1.jpg)
-
-Now things are setup to import Tradelib into Eclipse. Open Eclipse, and create a new Java project calling it Tradelib.
+Now things are setup to import **tradelib** into Eclipse. Open Eclipse, and create a new Java project.
 
 ![](https://github.com/ivannp/wiki-images/blob/master/eclipse1.jpg)
 
-Yes, the name should match what we have already created in the workspace. Hit enter, and we are done. There is a _Tradelib_ project in our workspace.
+When the **Create a Java Project** dialog appears, put **tradelib** as the name:
+
+![](https://github.com/ivannp/wiki-images/blob/master/eclipse3.png)
+
+Yes, the name should match the folder we have already created in the workspace. Hit enter, and we are done. There is a **tradelib** project in our workspace.
 
 ![](https://github.com/ivannp/wiki-images/blob/master/eclipse2.jpg)
 
-The idea of this layout is to share the same workspace between the framework, _Tradelib_, and the strategies. Each will still have its own directory, thus, a separate Git project, so one doesn't mess up the library open source code with the, likely, proprietary strategy code.
