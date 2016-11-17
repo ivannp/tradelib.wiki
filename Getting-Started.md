@@ -1,5 +1,7 @@
 This is a tutorial how to install the **tradelib** library and get running an example using it.
 
+## Cloning the Projects and Setting Up the Workspace
+
 The fastest way is to clone Tradelib directory into the Eclipse workspace directory. Again, in my workflow I have a workspace which is used only for trading related tasks. So, let's follow this design.
 
 Create a directory called **jtrading**. For this instructions, I will assume the full path is: **C:\ttt\jtrading**. First, initialize the workspace, by making it the active workspace in Eclipse. For that, open Eclipse, and from the File menu select **Switch Workspace**.
@@ -55,6 +57,16 @@ In order to build from Eclipse, there is one last step - we need to add **tradel
 
 In the **Properties for simple-momentum** dialog box, first change the tab to **Projects**, then hit the **Add...** and mark **tradelib**.
 
-![](https://github.com/ivannp/wiki-images/blob/master/eclipse5.png)
+![](https://github.com/ivannp/wiki-images/blob/master/eclipse6.png)
 
 Hit OK and we are done.
+
+## Running the Simple Momentum Back-Test
+
+Once again, right click on the **simple-momentum** project, select **Run As**, and then **Spring Boot App** (or **Java Application**).
+
+![](https://github.com/ivannp/wiki-images/blob/master/eclipse7.png)
+
+The back-testing runs, and the output is produced in the **Console** window:
+
+![](https://github.com/ivannp/wiki-images/blob/master/eclipse8.png)
