@@ -1,5 +1,9 @@
 This tutorial covers in details how to install the **tradelib** library and how to get running the **simple-momentum** strategies which uses **tradelib**.
 
+## Installing Spring Tool Suite
+
+I use Spring to wire up the strategies and their configurations. Thus, although **tradelib** is not using Spring, if you want to run the example strategy without any changes, you need Spring. There are [various ways to install it](http://spring.io/tools/sts/all), I usually do the **Update Sites** option, but the other options should work too.
+
 ## Cloning the Projects and Setting Up the Workspace
 
 The fastest way is to clone Tradelib directory into the Eclipse workspace directory. Again, in my workflow I have a workspace which is used only for trading related tasks. So, let's follow this design.
